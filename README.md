@@ -8,7 +8,6 @@ A minimalist black-themed web application for real-time speech emotion recogniti
 - 🧠 **AI-Powered Emotion Analysis** - Advanced ML models for emotion detection
 - 📊 **Visual Emotion Display** - Beautiful emotion visualization with emojis and colors
 - 💾 **Analysis History** - Store and view past emotion analyses
-- 🖤 **Minimalist Black Theme** - Sleek, modern dark interface
 - 📱 **Responsive Design** - Works on desktop and mobile devices
 
 ## 🛠 Tech Stack
